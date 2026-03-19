@@ -1,0 +1,17 @@
+[
+    {
+        "name": "John Doe",
+        "age": 21,
+        "major": "Computer Science"
+    },
+    {
+        "name": "Jane Smith",
+        "age": 22,
+        "major": "Mathematics"
+    },
+    {
+        "name": "Emily Brown",
+        "age": 20,
+        "major": "Physics"
+    }
+]

@@ -1,0 +1,1 @@
+txt = "india is my /country/ all indians are my brothers and sisters"
